@@ -1,0 +1,16 @@
+# Build files
+build/
+
+# GCC coverage files
+*.gcda
+*.gcno
+*.gcov
+
+# Executables and object files
+*.exe
+*.o
+*.obj
+*.a
+
+# IDE files
+.vscode/
